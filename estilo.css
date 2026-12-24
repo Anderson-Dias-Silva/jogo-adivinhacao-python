@@ -1,0 +1,30 @@
+/* Fundo em degradê: verde, azul e roxo escuros */
+.stApp {
+    background: linear-gradient(135deg, #06281F 20%, #0B1638 50%, #240F45 80%);
+    background-attachment: fixed;
+}
+
+/* Barra do topo transparente, para não cortar o degradê */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Cartão do formulário, com sombra */
+[data-testid="stForm"] {
+    background: rgba(20, 29, 53, 0.75);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+/* Botões principais em degradê, com sombra */
+[data-testid="stBaseButton-primary"],
+[data-testid="stBaseButton-primaryFormSubmit"] {
+    background: linear-gradient(90deg, #0F766E, #4338CA, #6D28D9);
+    border: none;
+    box-shadow: 0 6px 18px rgba(67, 56, 202, 0.45);
+}
+
+/* Botões principais ao passar o mouse */
+[data-testid="stBaseButton-primary"]:hover,
+[data-testid="stBaseButton-primaryFormSubmit"]:hover {
+    filter: brightness(1.15);
+}
