@@ -35,23 +35,35 @@ def jogar_partida():
         elif palpite > aleatorio:
             print('Muito alto!')
         else:
-            print('Acertou')
+            print('Acertou!')
             break
 
     print(f'Total de tentativas: {tentativas}')
 
 
+def responder_sim_ou_nao(pergunta):
+    while True:
+        resposta = input(pergunta).strip().lower()
+        if resposta == 'sim':
+            return True
+        if resposta in ('não', 'nao'):
+            return False
+        print('Resposta inválida! Digite "sim" ou "não".')
+
+
 def main():
     print('=== JOGO DA ADIVINHAÇÃO ===')
+    print('Instruções: tente adivinhar o número de 1 a 10 que o Python escolheu. Não há limite de tentativas.')
 
-    while input('Digite "sim" para começar a jogar: ').strip().lower() != 'sim':
-        print('Você precisa digitar "sim" para continuar.')
+    if not responder_sim_ou_nao('Deseja começar a jogar? (sim/não): '):
+        print('Uma pena. Esperamos que volte em breve!')
+        return
 
     print('Jogo iniciado. Tente adivinhar o número!')
 
     while True:
         jogar_partida()
-        if input('Deseja jogar novamente? (sim/não): ').strip().lower() != 'sim':
+        if not responder_sim_ou_nao('Deseja jogar novamente? (sim/não): '):
             break
 
     print('Obrigado por jogar o JOGO DA ADIVINHAÇÃO. Até mais!')
