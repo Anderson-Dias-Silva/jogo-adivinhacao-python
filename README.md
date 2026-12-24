@@ -11,3 +11,29 @@ A cada tentativa, o programa deve informar:
 - "Acertou!" se for igual
 
 Ao final, informe quantas tentativas foram necessárias para acertar.
+
+## Duas versões
+
+| Versão | Arquivo |
+|---|---|
+| Terminal | `jogo_adivinhação.py` |
+| Interface web | `app.py` |
+
+As duas têm as mesmas regras, e é possível jogar várias partidas seguidas. Nada é salvo: a contagem de tentativas recomeça a cada partida.
+
+## Como executar
+
+**Terminal:** requer apenas o Python 3.
+
+```bash
+python jogo_adivinhação.py
+```
+
+**Interface web:** instale o Streamlit uma vez e depois inicie o app.
+
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+O navegador abre em `http://localhost:8501`. Para encerrar, use `Ctrl+C` no terminal.
